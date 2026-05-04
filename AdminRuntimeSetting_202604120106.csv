@@ -1,0 +1,7 @@
+"key","bool_value","updated_by","created_at","updated_at","string_value"
+bot_betting_choice_enabled,0,32,"2026-03-17 15:08:21","2026-03-17 15:08:21",
+bot_betting_enabled,0,32,"2026-03-09 16:45:13","2026-03-17 15:08:21",
+bot_unlock_condition,0,32,"2026-03-17 15:08:21","2026-03-17 15:08:21",play
+bot_unlock_enabled,1,32,"2026-03-17 15:08:21","2026-03-17 15:08:21",
+feature_visibility.achievement,0,32,"2026-03-30 09:36:37","2026-03-30 09:36:37",
+feature_visibility.mission,0,32,"2026-03-30 09:36:37","2026-03-30 09:36:37",

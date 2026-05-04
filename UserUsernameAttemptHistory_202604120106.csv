@@ -1,0 +1,6 @@
+"id","user_id","attempted_username","attempted_at","reason_code","message","changed_by_type","changed_by_admin_id","changed_by_admin_username","source_ref_type","source_ref_id"
+1,2731,wak.7,"2026-03-15 23:17:28",same_as_current,새로운 사용자명이 현재 사용자명과 동일합니다,self,,,user_profile_edit,"2731"
+2,2910,rjb725,"2026-03-29 14:13:07",same_as_current,새로운 사용자명이 현재 사용자명과 동일합니다,self,,,user_profile_edit,"2910"
+3,2918,Vtin,"2026-03-30 15:29:02",same_as_current,새로운 사용자명이 현재 사용자명과 동일합니다,self,,,user_profile_edit,"2918"
+4,2956,Robi,"2026-04-05 15:41:47",same_as_current,새로운 사용자명이 현재 사용자명과 동일합니다,self,,,user_profile_edit,"2956"
+5,2962,Ovoshemyaso,"2026-04-07 17:41:33",same_as_current,새로운 사용자명이 현재 사용자명과 동일합니다,self,,,user_profile_edit,"2962"

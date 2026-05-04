@@ -1,0 +1,4 @@
+"id","item_code","display_name","description","item_type","currency_type","price_amount","duration_sec","effect_payload","is_active","version","updated_by","created_at","updated_at"
+1,bot_free_entry_pass_default,Bot Free Entry Pass,Consumes instead of bot entry coin when available.,bot_free_entry_pass,coin,0,,"",1,1,,"2026-03-09 16:45:11","2026-03-09 16:45:11"
+2,bot_undo_ticket_default,Bot Undo Ticket,Enables one undo action in bot game.,bot_undo_ticket,coin,0,,"",1,1,,"2026-03-09 16:45:11","2026-03-09 16:45:11"
+3,penalty_shield_default,Arena Penalty Shield,Cancels one arena trophy penalty on loss.,penalty_shield,coin,0,,"",1,1,,"2026-03-09 16:45:11","2026-03-09 16:45:11"

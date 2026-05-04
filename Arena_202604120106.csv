@@ -1,0 +1,13 @@
+"id","name","description","arena_type","min_trophies","max_trophies","is_active","entry_fee","winning_coin","trophy_gain","trophy_loss"
+1,BRONZE,BRONZE Arena,standard,0,99,1,10,20,7,4
+2,SILVER,SILVER Arena,standard,100,299,1,50,100,10,6
+3,GOLD,GOLD Arena,standard,300,699,1,200,400,15,9
+4,PLATINUM,PLATINUM Arena,standard,700,1399,1,600,1200,25,15
+5,DIAMOND,DIAMOND Arena,standard,1400,2499,1,1500,3000,40,24
+6,CHAMPION,CHAMPION Arena,standard,2500,,1,4000,8000,60,36
+101,BRONZE,BRONZE Arena - Fast-paced battles,blitz,0,99,1,8,16,7,4
+102,SILVER,SILVER Arena - Quick duels,blitz,100,299,1,40,80,10,6
+103,GOLD,GOLD Arena - Rapid combat,blitz,300,699,1,160,320,15,9
+104,PLATINUM,PLATINUM Arena - Swift encounters,blitz,700,1399,1,480,960,25,15
+105,DIAMOND,DIAMOND Arena - Fast legends,blitz,1400,2499,1,1200,2400,40,24
+106,CHAMPION,CHAMPION Arena - Lightning legends,blitz,2500,,1,3200,6400,60,36

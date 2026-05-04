@@ -1,0 +1,2 @@
+"id","is_public","is_pinned","created_at","updated_at","sort_order","status","created_by_admin_id","last_edited_by_admin_id","requested_by_admin_id","requested_at","approved_by_admin_id","approved_at","rejected_by_admin_id","rejected_at","rejection_reason","scheduled_publish_at","published_at","archived_at","publish_job_status","publish_job_error","approval_comment"
+1,0,0,"2026-03-17 14:12:24","2026-03-17 14:12:24",0,draft,32,32,,,,,,,,,,,,,

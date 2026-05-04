@@ -1,0 +1,4 @@
+"id","product_id","channel","currency","amount_minor","is_active","created_at","updated_at","offer_id","external_price_id"
+1,1,web,KRW,1100,1,"2026-03-15 00:00:00","2026-03-15 00:00:00",1,
+2,2,web,KRW,5500,1,"2026-03-15 00:00:00","2026-03-15 00:00:00",2,
+3,3,web,KRW,11000,1,"2026-03-15 00:00:00","2026-03-15 00:00:00",3,

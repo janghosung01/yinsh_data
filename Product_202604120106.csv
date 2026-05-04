@@ -1,0 +1,4 @@
+"id","code","item_type","title","is_active","created_at","updated_at","description","default_locale","localized_title_json","localized_description_json","metadata_json","grant_set_id"
+1,gems_10,consumable,"10 Gems",1,"2026-03-15 00:00:00","2026-03-15 00:00:00",,,"","","",8
+2,gems_50,consumable,"50 Gems",1,"2026-03-15 00:00:00","2026-03-15 00:00:00",,,"","","",9
+3,gems_100,consumable,"100 Gems",1,"2026-03-15 00:00:00","2026-03-15 00:00:00",,,"","","",10

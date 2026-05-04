@@ -1,0 +1,2 @@
+"id","policy_id","referrer_user_id","tier_id","gift_box_id","granted_at","status","created_at","reward_policy_version","reward_snapshot_json"
+1,1,2414,1,82,"2026-03-14 05:20:43",granted,"2026-03-14 05:20:43",1,"[{""type"": ""coin"", ""amount"": 30}]"

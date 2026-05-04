@@ -1,0 +1,2 @@
+"id","name","status","starts_at","ends_at","created_by","created_at","updated_at","redeem_reward_payload_json","referee_reward_payload_json","redeem_grant_set_id","referee_grant_set_id"
+1,System Friend Invite Campaign,active,"2026-01-01 00:00:00",,,"2026-03-10 00:40:34","2026-03-30 06:52:37","[{""type"": ""coin"", ""amount"": 10}]","[{""type"": ""coin"", ""amount"": 50}]",16,17

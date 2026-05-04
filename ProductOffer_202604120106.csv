@@ -1,0 +1,4 @@
+"id","code","product_id","offer_type","is_active","created_at","updated_at"
+1,purchase:gems_10,1,direct_purchase,1,"2026-03-15 00:00:00","2026-03-15 00:00:00"
+2,purchase:gems_50,2,direct_purchase,1,"2026-03-15 00:00:00","2026-03-15 00:00:00"
+3,purchase:gems_100,3,direct_purchase,1,"2026-03-15 00:00:00","2026-03-15 00:00:00"

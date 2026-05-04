@@ -1,0 +1,1 @@
+"id","transaction_id","purchase_order_id","provider","status","provider_reference","failure_code","failure_message","raw_payload","verified_at","created_at","updated_at"

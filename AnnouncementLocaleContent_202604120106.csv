@@ -1,0 +1,2 @@
+"id","announcement_id","locale","title","summary","thumbnail_url","content_blocks_json"
+1,1,en,Maintenance Notice,Server update starts at 22:00 UTC.,,"[{""type"": ""heading"", ""data"": {""text"": ""Server Maintenance""}}, {""type"": ""text"", ""data"": {""text"": ""Server update starts at 22:00 UTC.\nPlease expect a short interruption.""}}]"

@@ -1,0 +1,9 @@
+"id","name","description","type","rarity","asset_key","price_coins","price_gems","is_purchasable","is_default","board_theme_config","localized_name_json","localized_description_json","default_locale","asset_version","thumbnail_url","is_active","is_public"
+1,Classic Ring,The classic white ring,ring,common,default_ring,0,0,0,1,"","","",,,,1,1
+2,Classic Marker,The classic marker,marker,common,default_marker,0,0,0,1,"","","",,,,1,1
+3,Default Emoticon 1,Default emoticon 1,emoticon,common,default_emoticon_1,0,0,0,1,"","","",,,,1,1
+4,Default Emoticon 2,Default emoticon 2,emoticon,common,default_emoticon_2,0,0,0,1,"","","",,,,1,1
+5,Default Emoticon 3,Default emoticon 3,emoticon,common,default_emoticon_3,0,0,0,1,"","","",,,,1,1
+6,Default Emoticon 4,Default emoticon 4,emoticon,common,default_emoticon_4,0,0,0,1,"","","",,,,1,1
+7,Default Emoticon 5,Default emoticon 5,emoticon,common,default_emoticon_5,0,0,0,1,"","","",,,,1,1
+11,Classic Skin,The classic default ring/marker skin,skin,common,default,0,0,0,1,"","","",en,,,1,1

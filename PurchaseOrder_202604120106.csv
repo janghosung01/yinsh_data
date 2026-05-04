@@ -1,0 +1,1 @@
+"id","order_id","user_id","product_id","offer_price_id","provider","status","product_code","price_amount","currency","failure_code","failure_message","provider_reference","admin_memo","admin_memo_updated_at","paid_at","created_at","updated_at","offer_id","idempotency_key","grant_snapshot_json"
